@@ -1,0 +1,253 @@
+/* =========================
+          FOOTER
+========================= */
+.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 35px 50px;
+  background-color: #111;
+  border-top: 1px solid #222;
+  overflow: hidden;
+}
+
+/* =========================
+      FOOTER IZQUIERDA
+========================= */
+.footer-left{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: absolute;
+  left: 50px;
+}
+
+.footer-brand{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo{
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.footer-line{
+  width: 1px;
+
+  height: 35px;
+  background-color: #444;
+}
+
+.footer-brand h2{
+  font-size: 28px;
+  color: white;
+}
+
+/* =========================
+      FOOTER CENTRO
+========================= */
+.footer-center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scroll-top-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background-color: #1a1a1a;
+  color: gold;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.scroll-top-btn:hover{
+  transform: translateY(-5px);
+  background-color: gold;
+  color: black;
+}
+
+/* =========================
+      FOOTER DERECHA
+========================= */
+.footer-right{
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  position: absolute;
+  right: 50px;
+}
+
+.footer-right a{
+  color: #999;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-right a:hover{
+  color: gold;
+}
+
+/* =========================
+      FOOTER BOTTOM
+========================= */
+.footer-bottom{
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.footer-bottom p{
+  color: #666;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* =========================
+      FOOTER RESPONSIVE
+========================= */
+@media (max-width: 768px){
+
+  .footer{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 70px 20px 40px;
+  }
+
+  /* =========================
+          ORDEN MOVIL
+  ========================= */
+  .footer-center{
+    order: 1;
+  }
+
+  .footer-left{
+    order: 2;
+  }
+
+  .footer-right{
+    order: 3;
+  }
+
+  .footer-bottom{
+    order: 4;
+  }
+
+  /* =========================
+        FOOTER LEFT
+  ========================= */
+  .footer-left{
+    position: static;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-brand{
+    justify-content: center;
+  }
+
+  .footer-brand h2{
+    font-size: 24px;
+  }
+
+  .footer-logo{
+    width: 40px;
+    height: 40px;
+  }
+
+  /* =========================
+        FOOTER RIGHT
+  ========================= */
+  .footer-right{
+    position: static;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .footer-right span{
+    font-size: 15px;
+  }
+
+  /* =========================
+        FOOTER BOTTOM
+  ========================= */
+  .footer-bottom{
+    position: static;
+    transform: none;
+    text-align: center;
+  }
+
+  .footer-bottom p{
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* =========================
+        MOBILE HOVER FIX
+  ========================= */
+  .scroll-top-btn:hover{
+    transform: none;
+    background-color: #1a1a1a;
+    color: gold;
+  }
+
+}
+
+/* =========================
+      COMPACT FOOTER
+========================= */
+.compact-footer{
+
+  padding: 40px 20px;
+
+  gap: 22px;
+}
+
+/* =========================
+      LOGO COMPACT
+========================= */
+.compact-footer .footer-brand h2{
+  font-size: 22px;
+}
+
+.compact-footer .footer-logo{
+  width: 34px;
+  height: 34px;
+}
+
+.compact-footer .footer-line{
+  height: 26px;
+}
+
+/* =========================
+      REDES COMPACT
+========================= */
+.compact-footer .footer-right{
+  gap: 18px;
+}
+
+.compact-footer .footer-right span{
+  font-size: 14px;
+}
+
+/* =========================
+      COPYRIGHT
+========================= */
+.compact-footer .footer-bottom p{
+  font-size: 11px;
+}

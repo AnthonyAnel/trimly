@@ -1,0 +1,16 @@
+
+/* =========================
+      SCROLL SUAVE
+========================= */
+html{
+  scroll-behavior: smooth;
+}
+
+/* =========================
+      CONFIGURACION BASE
+========================= */
+body{
+  overflow-x: hidden;
+
+  background-color: #111;
+}

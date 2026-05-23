@@ -1,0 +1,105 @@
+.hero{
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 140px 80px 80px;
+  background-color: #111;
+  gap: 50px;
+}
+
+/* =========================
+        HERO TEXT
+========================= */
+.hero-text{
+  max-width: 500px;
+}
+
+.hero-text h1{
+  font-size: 70px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-text p{
+  font-size: 20px;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.hero-text button{
+  background-color: gold;
+  border: none;
+
+  padding: 15px 25px;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover{
+  transform: scale(1.05);
+}
+
+/* =========================
+        HERO IMAGE
+========================= */
+.hero-image img{
+  width: 500px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* =========================
+      HERO RESPONSIVE
+========================= */
+@media (max-width: 768px){
+
+  .hero{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 140px 20px 70px;
+    gap: 40px;
+  }
+
+  /* =========================
+          HERO TEXT
+  ========================= */
+  .hero-text{
+    max-width: 100%;
+  }
+
+  .hero-text h1{
+    font-size: 42px;
+    line-height: 1.2;
+  }
+
+  .hero-text p{
+    font-size: 17px;
+    margin-bottom: 25px;
+  }
+
+  .hero-text button{
+    width: 100%;
+    max-width: 260px;
+    min-height: 52px;
+  }
+
+  /* =========================
+          HERO IMAGE
+  ========================= */
+  .hero-image img{
+    width: 100%;
+    max-width: 300px;
+    height: 380px;
+    object-fit: cover;
+  }
+
+}

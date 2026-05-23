@@ -1,0 +1,334 @@
+/* =========================
+        SERVICES PAGE
+========================= */
+.services-page{
+  min-height: 100vh;
+  padding: 140px 80px 100px;
+  background:
+    radial-gradient(circle at top, #1b1b1b 0%, #111 50%);
+  color: white;
+}
+
+/* =========================
+        HERO
+========================= */
+.services-hero{
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.services-hero h1{
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.services-hero p{
+  font-size: 20px;
+  color: #aaa;
+}
+
+/* =========================
+      SERVICES GRID
+========================= */
+.services-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+        SERVICE CARD
+========================= */
+.service-card{
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 35px 30px;
+  transition: 0.35s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+      GLOW EFFECT
+========================= */
+.service-card::before{
+  content: "";
+  position: absolute;
+
+  top: -100px;
+  right: -100px;
+  width: 180px;
+  height: 180px;
+  background: rgba(255,215,0,0.08);
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+/* =========================
+          HOVER
+========================= */
+.service-card:hover{
+  transform: translateY(-10px);
+  border-color: rgba(255,215,0,0.25);
+  box-shadow:
+    0px 10px 35px rgba(0,0,0,0.45);
+}
+
+.service-card:hover::before{
+  transform: scale(1.3);
+}
+
+/* =========================
+          TITLES
+========================= */
+.service-card h2{
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+          PRICE
+========================= */
+.service-card span{
+  display: inline-block;
+  font-size: 42px;
+  color: gold;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* =========================
+        DESCRIPTION
+========================= */
+.service-card p{
+  color: #aaa;
+  line-height: 1.6;
+}
+
+
+/* =========================
+        RESPONSIVE
+========================= */
+@media (max-width: 768px){
+
+  /* =========================
+        SERVICES PAGE
+  ========================= */
+  .services-page{
+    padding: 110px 20px 70px;
+  }
+
+  /* =========================
+            HERO
+  ========================= */
+  .services-hero{
+    margin-bottom: 50px;
+  }
+
+  .services-hero h1{
+    font-size: 42px;
+    line-height: 1.1;
+  }
+
+  .services-hero p{
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  /* =========================
+          SERVICES GRID
+  ========================= */
+  .services-grid{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* =========================
+          SERVICE CARD
+  ========================= */
+  .service-card{
+    padding: 28px 24px;
+
+    border-radius: 20px;
+  }
+
+  .service-card h2{
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .service-card span{
+    font-size: 34px;
+    margin-bottom: 15px;
+  }
+
+  .service-card p{
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+
+}
+
+/* =========================
+        FADE IN
+========================= */
+
+.services-hero{
+  animation: fadeUp 0.8s ease;
+}
+
+.service-card{
+  animation: fadeUp 0.8s ease;
+}
+
+/* =========================
+      ANIMATION DELAYS
+========================= */
+.service-card:nth-child(1){
+  animation-delay: 0.1s;
+}
+
+.service-card:nth-child(2){
+  animation-delay: 0.2s;
+}
+
+.service-card:nth-child(3){
+  animation-delay: 0.3s;
+}
+
+.service-card:nth-child(4){
+  animation-delay: 0.4s;
+}
+
+.service-card{
+  animation-fill-mode: both;
+}
+
+
+/* =========================
+        KEYFRAMES
+========================= */
+
+@keyframes fadeUp{
+  from{
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================
+        SERVICES CTA
+========================= */
+.services-cta{
+  margin-top: 90px;
+  padding: 60px 30px;
+  border-radius: 30px;
+  text-align: center;
+  background:
+    rgba(255,255,255,0.03);
+  border:
+    1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+  position: relative;
+  overflow: visible;
+}
+
+/* =========================
+          GLOW
+========================= */
+.services-cta::before{
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background:
+    rgba(255,215,0,0.08);
+  border-radius: 50%;
+  top: -120px;
+  right: -120px;
+}
+
+/* =========================
+          TITULO
+========================= */
+.services-cta h2{
+  font-size: 42px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+          TEXTO
+========================= */
+.services-cta p{
+  color: #aaa;
+  font-size: 18px;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================
+          BOTON
+========================= */
+.services-cta button{
+  background-color: gold;
+  border: none;
+  padding: 18px 32px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  transition:
+  transform 0.25s ease,
+  box-shadow 0.25s ease,
+  background-color 0.25s ease;
+  box-shadow:
+    0px 0px 0px rgba(255,215,0,0);
+  will-change: transform;
+}
+
+.services-cta button:hover{
+  transform: translateY(-1px);
+  box-shadow:
+    0px 6px 18px rgba(255,215,0,0.16);
+
+}
+
+/* =========================
+        RESPONSIVE
+========================= */
+@media (max-width: 768px){
+
+  .services-cta{
+    margin-top: 60px;
+    padding: 50px 20px;
+  }
+
+  .services-cta h2{
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .services-cta p{
+    font-size: 16px;
+  }
+
+  .services-cta button{
+    width: 100%;
+    max-width: 260px;
+  }
+
+}
